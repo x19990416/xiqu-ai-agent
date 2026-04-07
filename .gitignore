@@ -1,0 +1,43 @@
+# macOS / system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependency directories
+node_modules/
+portal/node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+portal/dist/
+portal/build/
+portal/coverage/
+
+# Tool caches
+.vite/
+portal/.vite/
+*.tsbuildinfo
+portal/*.tsbuildinfo
+
+# Local deploy scripts
+portal/publish.sh
+portal/package-lock.json
+portal/vite.config.js
+portal/vite.config.d.ts
+
+# Editor settings
+.idea/
+.vscode/
